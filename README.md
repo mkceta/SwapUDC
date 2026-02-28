@@ -1,66 +1,73 @@
-# SwapUDC 🎓🔄
+# SwapUDC: El Marketplace Soberano de la Comunidad UDC 🎓🔄
 
-**SwapUDC** es la aplicación definitiva para la comunidad universitaria de la UDC (Universidade da Coruña). Diseñada por y para estudiantes, facilita la economía circular y la búsqueda de vivienda de forma segura y eficiente.
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<!-- Copyright (C) 2026 - SwapUDC Contributors -->
 
-![Capas](https://img.shields.io/badge/Stack-React_Native_%7C_Expo_%7C_Supabase-blue)
-![License](https://img.shields.io/badge/License-AGPL--3.0-green)
+**SwapUDC** no es solo otra aplicación de compraventa. Es la respuesta tecnológica a la desconfianza y la falta de seguridad en las transacciones de segunda mano dentro del campus universitario. Construido sobre la base de la soberanía del software y la confianza mutua, SwapUDC conecta a estudiantes de la **Universidade da Coruña (UDC)** en un entorno seguro, auditado y eficiente.
 
-## 🌟 Características Principales
+---
+
+## 🚀 ¿Por qué SwapUDC?
+
+En un mercado saturado de soluciones genéricas, SwapUDC se especializa en las necesidades reales del estudiante:
+- **Cero Estafas**: Verificación obligatoria mediante correo institucional `@udc.es`. Si no eres de la UDC, no entras.
+- **Vivienda Digna**: Un feed especializado en pisos y habitaciones para estudiantes, con fotos verificadas y ubicación real.
+- **Soberanía del Software**: Bajo licencia **AGPL-3.0**, garantizando que el código siempre pertenezca a la comunidad.
+
+## ✨ Funcionalidades Core
 
 ### 🛒 Marketplace Universitario
-- **Compra/Venta de Productos**: Todo lo que un estudiante necesita: libros, apuntes, ropa, electrónica y más.
-- **Categorías Específicas**: Organizado por tipo de producto para encontrar lo que buscas en segundos.
-- **Lógica de Intercambio**: Pensado para facilitar el trueque o la venta directa.
+Intercambia libros, apuntes, material de laboratorio o electrónica con ejemplos de uso real:
+- *Ejemplo*: "Necesito el libro de Fundamentos de Programación para el miércoles". Encuéntralo, chatea y queda en la cafetería de la FIC en 5 minutos.
 
-### 🏠 Buscador de Pisos y Habitaciones
-- **Feed de Alojamiento**: Especializado en zonas universitarias (Riazor, Elviña, Campus, Zapateira...).
-- **Mapa Interactivo**: Visualiza la ubicación exacta de los pisos disponibles.
-- **Filtros Avanzados**: Habitaciones, servicios (ascensor, calefacción), electrodomésticos, etc.
+### 🏠 Buscador de Pisos y habitaciones
+- **Mapa Interactivo**: Ubicación exacta de inmuebles en Riazor, Elviña o La Zapateira.
+- **Filtros de Convivencia**: Filtra por "No fiestas", "Mascotas OK" o "Solo chicas".
+- **Verificación de Fotos**: Exigencia de al menos 5 imágenes para evitar anuncios fantasma.
 
-### 🎮 Gamificación y Logros
-- **Sistema de Medallas**: Gana logros por publicar anuncios, realizar búsquedas o ser un "Trader" activo.
-- **Perfil de Usuario**: Muestra tu reputación y tus hitos conseguidos en la plataforma.
+### 🎮 Gamificación (Engagement)
+- **Logros**: Gana medallas como "Apartment Hunter" o "Trusted Trader" que aumentan tu reputación en el campus.
 
-### 💬 Comunicación y Seguridad
-- **Chat Integrado**: Negocia y concreta detalles sin salir de la app.
-- **Pagos con Stripe**: Transacciones seguras con soporte para Stripe Payments.
-- **Autenticación UDC**: Acceso restringido a correos `@udc.es` para asegurar una comunidad real.
+### 💳 Pagos Seguros
+- **Integración Stripe**: Pagos digitales seguros.
+- **Bizum QR (Roadmap)**: Generación dinámica de QR para pagos instantáneos en mano sin intercambiar números de teléfono.
 
-## 🛠️ Stack Tecnológico
+---
 
-- **Frontend**: [React Native](https://reactnative.dev/) + [Expo](https://expo.dev/) (SDK 54).
-- **Enrutamiento**: Expo Router.
-- **Backend-as-a-Service**: [Supabase](https://supabase.com/) (Database, Auth, Storage, Edge Functions).
-- **Mapas**: React Native Maps.
-- **Pagos**: Stripe SDK.
-- **Tema**: Soporte nativo para Modo Claro y Oscuro.
+## 🛠️ Guía de Instalación Rápida
 
-## 🚀 Instalación y Desarrollo
+### Requisitos Previos
+- [Node.js](https://nodejs.org/) (v18+)
+- [Expo Go](https://expo.dev/client) en tu dispositivo móvil.
+- Cuenta de [Supabase](https://supabase.com/).
 
-1. **Clonar el repositorio**:
+### Setup en 3 Pasos
+1. **Clonar y Dependencias**:
    ```bash
    git clone https://github.com/mkceta/SwapUDC.git
    cd SwapUDC
-   ```
-
-2. **Instalar dependencias**:
-   ```bash
    npm install
    ```
-
-3. **Variables de Entorno**:
-   Crea un archivo `.env` o configura las constantes en `utils/supabase.ts` con tus credenciales de Supabase.
-
-4. **Ejecutar el proyecto**:
+2. **Configuración**:
+   Renombra `.env.example` a `.env` y añade tu `SUPABASE_URL` y `SUPABASE_ANON_KEY`.
+3. **Lanzar**:
    ```bash
    npx expo start
    ```
-
-## ⚖️ Licencia
-
-Este proyecto está bajo la licencia **GNU Affero General Public License v3.0 (AGPL-3.0)**. 
-
-Significa que cualquier persona que use este software a través de la red tiene derecho a recibir el código fuente. Para más detalles, consulta el archivo [LICENSE](./LICENSE).
+   Escanea el código QR con la app **Expo Go** y ¡listo!
 
 ---
-*Desarrollado con ❤️ para la UDC.*
+
+## ⚖️ Licencia AGPL-3.0
+
+Hemos elegido la **GNU Affero General Public License v3.0** por una razón crítica: la **cláusula de red (SaaS)**. Al ser una aplicación que corre en servidores y se accede vía red, la AGPL obliga a cualquier persona que modifique SwapUDC y lo ofrezca como servicio a liberar sus mejoras al público. Esto protege el trabajo de los contribuyentes y asegura que SwapUDC siempre sea libre para la UDC.
+
+---
+
+## 🤝 Soporte y Comunidad
+
+- **Issues**: Para reportar bugs o proponer features, usa el [tracker de GitHub](https://github.com/mkceta/SwapUDC/issues).
+- **Canal Oficial**: Discord de la HackUDC (Canal Proyecto SwapUDC).
+
+---
+*Release early, release often! Desarrollado con ❤️ para la HackUDC.*
